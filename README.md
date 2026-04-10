@@ -1,8 +1,8 @@
 # 🎴 Well met!
 
-Welcome to my page!
+Data Engineer + Product Analyst @ T-Bank (ex. Tinkoff Bank)
 
-DS/MLE + Backend from :ru: **Novosibirsk, Russia**, currently living in :ru: **Saint-Petersburg, Russia**.
+Born in :ru: **Novosibirsk, Russia**, currently living in :ru: **Saint-Petersburg, Russia**.
 
 ## Technologies I use in my works
 
