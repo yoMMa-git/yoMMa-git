@@ -1,7 +1,5 @@
 # 🎴 Well met!
 
-**Data & ML Engineer**
-
 ***“The only way to go fast is to go well.”***  
 — Robert C. Martin, *[Clean Code](https://www.oreilly.com/library/view/clean-code-a/9780135398586/ch33.xhtml)*
 
